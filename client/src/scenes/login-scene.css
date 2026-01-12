@@ -1,0 +1,81 @@
+#login-form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px;
+}
+
+#login-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+#login-buttons {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.login-input {
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #34495e;
+    border-radius: 5px;
+    background: #ecf0f1;
+}
+
+.login-input:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+#primary-button {
+    padding: 12px;
+    font-size: 16px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#primary-button:hover {
+    background: #2980b9;
+}
+
+#primary-button.register-mode {
+    background: #2ecc71;
+}
+
+#primary-button.register-mode:hover {
+    background: #27ae60;
+}
+
+#toggle-button {
+    padding: 8px;
+    font-size: 14px;
+    background: transparent;
+    color: #95a5a6;
+    border: none;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+#toggle-button:hover {
+    color: #7f8c8d;
+}
+
+#email-input {
+    display: none;
+}
+
+#email-input.visible {
+    display: block;
+}

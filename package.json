@@ -1,0 +1,26 @@
+{
+  "name": "pokemmo",
+  "version": "1.0.0",
+  "description": "MMO Browser-based Pokémon-style 2D MMO game built with TypeScript, Pixi.js, Node.js, and Socket.io. Features real-time multiplayer, map instances, chat system, and JWT authentication.",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "npm run dev --workspace=client",
+    "dev:server": "npm run dev --workspace=server",
+    "build": "npm run build --workspaces",
+    "build:client": "npm run build --workspace=client",
+    "build:server": "npm run build --workspace=server",
+    "clean": "npm run clean --workspaces"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
